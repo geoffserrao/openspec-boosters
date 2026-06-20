@@ -1,4 +1,4 @@
-# claude-opsx-kit
+# opsx-boosters
 
 A **booster pack** for [OpenSpec](https://openspec.dev) on [Claude Code](https://claude.com/claude-code):
 extra `opsx:` slash commands that layer *on top of* OpenSpec, in a repo I actually control. OpenSpec stays
