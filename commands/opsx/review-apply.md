@@ -1,6 +1,6 @@
 ---
 name: "OPSX: Review Apply"
-description: Adversarial multi-agent CODE review of an implemented OpenSpec change — completeness, correctness, and spec conformance.
+description: Adversarial multi-agent code review of an implemented OpenSpec change — completeness, correctness, and spec conformance, with a requirement→implemented?/tested? matrix and a ready-to-archive/needs-work verdict. Run after /opsx:apply and before /opsx:sync or /opsx:archive.
 category: Review
 tags: [workflow, review, code, experimental]
 ---

@@ -1,6 +1,6 @@
 ---
 name: "OPSX: Review Proposals"
-description: Adversarial multi-agent design review of proposed OpenSpec change(s) — find, refute/confirm, synthesize.
+description: Adversarial multi-agent design review of proposed OpenSpec change(s) — reviewer lenses find issues, a skeptic refutes/confirms each, a synthesizer gives a per-change verdict. Run after /opsx:propose and before /opsx:apply.
 category: Review
 tags: [workflow, review, artifacts, experimental]
 ---
