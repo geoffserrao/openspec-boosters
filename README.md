@@ -2,7 +2,7 @@
 
 A **booster pack** for [OpenSpec](https://openspec.dev) on [Claude Code](https://claude.com/claude-code):
 extra `opsx:` slash commands that layer *on top of* OpenSpec, in a repo I actually control. OpenSpec stays
-a separate dependency (its skills + base commands come from its CLI) — this repo only carries my additions,
+a separate dependency (its skills + base commands come from its CLI). This repo only carries my additions,
 so there's no upstream to track and nothing to keep in sync.
 
 ## The boosters
